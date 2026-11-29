@@ -218,7 +218,7 @@ Disabling and removing the package does not drop the `panth_faq_*` tables, the `
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-faq.html](https://kishansavaliya.com/magento-2-faq.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-faq/issues)
 
