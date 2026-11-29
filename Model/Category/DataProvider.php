@@ -145,7 +145,7 @@ class DataProvider extends AbstractDataProvider
             if (!empty($persisted)) {
                 $tmp = $this->collection->getNewEmptyItem();
                 $tmp->setData($persisted);
-                $this->loadedData[$tmp->getId()] = $tmp->getData();
+                $this->loadedData[$tmp->getId() ?? ''] = $tmp->getData();
                 $this->dataPersistor->clear('panth_faq_category');
             }
 
